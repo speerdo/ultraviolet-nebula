@@ -18,9 +18,9 @@
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
     "@tailwindcss/vite": "^4.3.5",
-    "autoprefixer": "^10.6.2",
-    "postcss": "^8.5.32",
-    "prettier": "^3.9.10",
+    "autoprefixer": "^10.7.0",
+    "postcss": "^8.5.33",
+    "prettier": "^3.10.1",
     "prettier-plugin-astro": "^1.1.2",
     "tailwindcss": "^4.3.4",
     "typescript": "^6.0.3"
