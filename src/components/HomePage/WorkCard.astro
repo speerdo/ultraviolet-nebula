@@ -5,11 +5,13 @@ const { project } = Astro.props;
 <div class="project-card">
   <div class="image-wrapper">
     <a href={project.link}>
-      <div
+      <img
         class="image-container"
-        style={`background-image: url(${project.image})`}
-      >
-      </div>
+        src={project.image}
+        alt={`${project.title} preview`}
+        loading="lazy"
+        decoding="async"
+      />
       <div class="image-overlay"></div>
     </a>
   </div>
@@ -55,9 +57,9 @@ const { project } = Astro.props;
     height: 240px;
   }
 
+  /* Sized the same as the background image it replaces (cover, anchored top). */
   .image-container {
-    @apply absolute inset-0 w-full h-full bg-cover bg-top;
-    transition: transform 0.3s ease;
+    @apply absolute inset-0 w-full h-full object-cover object-top;
   }
 
   .image-overlay {
