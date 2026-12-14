@@ -6,10 +6,25 @@ import CTA from "../components/CTA.astro";
 
 type Props = CollectionEntry<"blog">["data"];
 
+import { PERSON_ID } from "../schema";
+
 const { title, description, pubDate, updatedDate, heroImage } = Astro.props;
+
+const blogPosting = {
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  headline: title,
+  description,
+  datePublished: pubDate.toISOString(),
+  dateModified: (updatedDate ?? pubDate).toISOString(),
+  ...(heroImage && { image: new URL(heroImage, Astro.site).href }),
+  author: { "@id": PERSON_ID },
+  mainEntityOfPage: new URL(Astro.url.pathname, Astro.site).href,
+};
 ---
 
 <BaseLayout title={title} description={description}>
+  <script type="application/ld+json" set:html={JSON.stringify(blogPosting)} />
   <main class="blog-post">
     <article>
       <div class="hero-image">

@@ -1,0 +1,23 @@
+# Adam Speer
+
+Senior full-stack engineer in Indianapolis building AI-powered workflow automation and web applications.
+
+## About
+
+- [Home](https://www.adamspeerweb.dev/): Who I am, what I build, my expertise and my work history.
+
+## Work
+
+- [My Work](https://www.adamspeerweb.dev/#work): Portfolio of client sites and products, each with a case study.
+
+## Contact
+
+- [Contact](https://www.adamspeerweb.dev/contact): Email, LinkedIn and a contact form.
+
+## Blog
+
+- [Building an AI Spec-Driven Data Pipeline for eBikeLocal](https://www.adamspeerweb.dev/blog/ebikelocal-ai-data-pipeline/): How I aggregated fragmented vendor data into one accurate nationwide directory using an AI-assisted pipeline, Google APIs, and serverless Postgres.
+- [AG & Business Legal Strategies Redesign Project](https://www.adamspeerweb.dev/blog/ag-and-buisness-legal-stragegies/): Another successful client launch for my client BLNKPG.
+- [RecycleOldTech.com: A Hybrid Astro Web App](https://www.adamspeerweb.dev/blog/recycle-old-tech/): Building a nationwide directory for electronics recycling.
+- [AI Automation](https://www.adamspeerweb.dev/blog/workflow-automation/): How I can help your business automate workflows.
+- [Why am I blogging?](https://www.adamspeerweb.dev/blog/why-blog/): Welcome to my blog at AdamSpeerWeb.Dev!
